@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+frontend/node_modules/
+
+# env
+.env
+.env.*
+
+# builds
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db

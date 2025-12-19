@@ -1,0 +1,18 @@
+[project]
+name = "pair-programming-backend"
+version = "0.1.0"
+description = "FastAPI backend for a real-time pair programming prototype"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.110.0",
+  "uvicorn[standard]>=0.27.0",
+  "pydantic>=2.6.0",
+  "pydantic-settings>=2.2.0",
+  "SQLAlchemy>=2.0.25",
+  "asyncpg>=0.29.0",
+  "greenlet>=3.0.3",
+  "python-dotenv>=1.0.1",
+]
+
+[tool.uvicorn]
+factory = false
